@@ -1,0 +1,69 @@
+Title: Gumball Machine
+
+----
+
+Robot-img: - file://wgkhsQS3GhmDCZcH
+
+----
+
+Robot-entry: user puts coin in and then cranks the lever to release a gumball
+
+----
+
+Robot-location: stl galleria
+
+----
+
+Latitude: 38.63564
+
+----
+
+Longitude: -90.347823
+
+----
+
+Author-entry: Lou
+
+----
+
+Color: 
+
+----
+
+Cover-image: 
+
+----
+
+Date: 2026-11-09 16:26:00
+
+----
+
+Updated: 
+
+----
+
+Show-title: false
+
+----
+
+Hide-dates: false
+
+----
+
+Hide-color-card: false
+
+----
+
+Hide-tags: false
+
+----
+
+Tags: 
+
+----
+
+Related: 
+
+----
+
+Uuid: B3XdRFZcdfV3NLd0

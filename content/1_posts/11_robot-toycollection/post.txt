@@ -1,0 +1,77 @@
+Title: Horse!
+
+----
+
+Robot-img: - file://4oXbnyAJhAtreneF
+
+----
+
+Robot-entry: horse moves when you put coins in the box
+
+----
+
+Robot-location: state line hyvee
+
+----
+
+Latitude: 38.990201
+
+----
+
+Longitude: -94.609756
+
+----
+
+Author-entry: Lou
+
+----
+
+Color: 
+
+----
+
+Cover-image: 
+
+----
+
+Date: 2026-11-09 15:28:00
+
+----
+
+Updated: 
+
+----
+
+Show-title: false
+
+----
+
+Hide-dates: false
+
+----
+
+Hide-color-card: false
+
+----
+
+Hide-tags: false
+
+----
+
+Tags: 
+
+----
+
+Related: 
+
+----
+
+Page-content: Test
+
+----
+
+References: 
+
+----
+
+Uuid: RITpfTBLKefvddhE

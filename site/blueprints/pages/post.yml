@@ -1,0 +1,101 @@
+title: Post
+
+options:
+  changeSlug: true
+  changeStatus: true
+  delete: true
+
+columns:
+  main:
+    width: 2/3
+    sections:
+      content:
+        type: fields
+        fields:
+          robot_img:
+            label: img for robot
+            type: files
+          robot_entry:
+            label: description of robot
+            type: textarea
+            size: small
+          robot_location:
+            label: location address 
+            type: text
+          latitude:
+            label: Latitude
+            type: number
+            step: 0.000001
+          longitude:
+            label: Longitude
+            type: number
+            step: 0.000001
+          author_entry: 
+            label: author name 
+            type: text
+            
+
+  sidebar:
+    width: 1/3
+    sections:
+      meta:
+        type: fields
+        fields:
+          staticSiteGenerator:
+            label: Generate a static version of the site
+            type: staticSiteGenerator
+          color:
+            label: Color
+            type: color
+            # default: "#0f0f0f"
+            alpha: true
+          cover_image:
+            label: Cover Image
+            type: url
+            help: Enter the URL of an external image
+          date:
+            label: Publication Date
+            type: date
+            time:
+              step:
+                unit: minute
+                size: 1 
+            required: true
+            default: now
+          updated:
+            label: Updated
+            type: date
+            time:
+              step:
+                unit: minute
+                size: 1 
+          show_title:
+            label: Show title
+            type: toggle
+            default: false
+          hide_dates:
+            label: Hide dates
+            type: toggle
+            default: false
+          hide_color_card:
+            label: Hide color card
+            type: toggle
+            default: false
+          hide_tags:
+            label: Hide tags
+            type: toggle
+            default: false
+          tags:
+            label: Tags
+            type: tags
+      
+          related:
+              type: pages
+              label: Related Posts
+              parent: site.find('posts')
+              template: post
+              query: site.find('posts')
+              text: "{{ page.title }}"
+              info: "{{ page.date.toDate('Y-m-d') }}"
+              empty: No related posts found
+              sortBy: date desc
