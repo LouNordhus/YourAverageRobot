@@ -301,6 +301,17 @@ footer p {
 }
 
 
+p.entry{
+    font-size:1.5em;
+    margin:0;
+
+}
+
+p.metadata{
+    font-size: 0.75em;
+    font-family: monospace;
+}
+
 /* Mobile */
 @media (max-width: 768px) {
     a#home {
